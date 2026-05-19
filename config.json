@@ -1,0 +1,56 @@
+{
+    "app": {
+        "name": "AI-Powered Cloud-Aware NIDS/IPS Platform",
+        "version": "1.0.0",
+        "demo_mode": true,
+        "log_level": "INFO"
+    },
+    "detection": {
+        "model_path": "models/trained_model.joblib",
+        "scaler_path": "models/scaler.joblib",
+        "label_encoder_path": "models/label_encoder.joblib",
+        "confidence_threshold": 0.7,
+        "alert_threshold_high": 0.9,
+        "alert_threshold_medium": 0.7,
+        "max_alerts_per_minute": 100,
+        "enable_ml_detection": true,
+        "enable_rule_detection": true
+    },
+    "capture": {
+        "interface": "auto",
+        "bpf_filter": "ip",
+        "flow_timeout_seconds": 30,
+        "max_packets_in_memory": 10000,
+        "enable_live_capture": false
+    },
+    "response": {
+        "auto_block_enabled": false,
+        "auto_block_threshold": 0.95,
+        "blocked_ips_file": "logs/blocked_ips.json",
+        "max_blocked_ips": 500
+    },
+    "cloud": {
+        "enable_cloud_monitor": true,
+        "vpc_log_path": "data/sample_vpc_flow_logs.json",
+        "anomaly_z_threshold": 2.5,
+        "traffic_spike_multiplier": 3.0
+    },
+    "api": {
+        "enabled": false,
+        "host": "127.0.0.1",
+        "port": 5000,
+        "cors_enabled": true
+    },
+    "logging": {
+        "log_directory": "logs",
+        "max_log_size_mb": 50,
+        "max_log_files": 10,
+        "log_format": "json"
+    },
+    "ui": {
+        "theme": "dark",
+        "refresh_rate_ms": 1000,
+        "max_table_rows": 5000,
+        "show_system_tray": true
+    }
+}

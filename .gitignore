@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/*.log
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Secrets / Config overrides
+*.env
+.env
+
+# Compiled models (large binary files)
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Scratch / temp files
+scratchpad_*.md
